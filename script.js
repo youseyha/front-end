@@ -9,6 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
         button.style.backgroundColor = "#28a745"; // Green success color
         
         // Create a fun alert greeting
-        alert("Welcome to your new frontend website! 🚀");
+        alert("hello team work sarasa");
     });
 });
